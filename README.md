@@ -146,7 +146,7 @@ Interactive API documentation is available at `/docs` when the server is running
 ## Contributor spotlight
 
 **[@vrath1708-lab](https://github.com/vrath1708-lab)**<br>
-Project contributions: **frontend · backend · RAG · deployment**
+Project contributions: **Backend · RAG · deployment**
 
 ---
 
